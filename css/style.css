@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 350px;
+    border: 1px #cccc solid;
+    border-radius: 5px;
+
+}
+
+.card-image {
+    width: 100%;
+}
+
+.container-text {
+    padding: 30px;
+}
+
+.card-description {
+    margin-block: 20px;
+    text-align: justify;
+}
+
+.card-button {
+    width: 100%;
+    padding: 10px;
+    background-color: darkslateblue;
+    color: #ffffff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.card-button:hover{
+background-color: rgb(21, 1, 50);
+}
